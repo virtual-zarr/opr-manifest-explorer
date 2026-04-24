@@ -3,7 +3,7 @@ name = "xopr-manifest-explorer"
 version = "0.1.0"
 description = "Interactive visualization of XOPR (Open Polar Radar) chunk manifests"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = "Apache-2.0"
 dependencies = [
     "virtualizarr[hdf]",
@@ -21,3 +21,6 @@ dependencies = [
 dev = [
     "ujson",
 ]
+
+[tool.uv.sources]
+virtualizarr = { path = "../../zarr-developers/VirtualiZarr", editable = true }

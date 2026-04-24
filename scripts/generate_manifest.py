@@ -49,7 +49,10 @@ def main():
         "file_version",
         "radiometric_corr_dB",
     ]
-    parser = vz.parsers.HDFParser(drop_variables=MATLAB_INTERNAL_GROUPS)
+    parser = vz.parsers.HDFParser(
+        drop_variables=MATLAB_INTERNAL_GROUPS,
+        squeeze=True
+    )
     manifest_store = parser(FULL_URL, registry=registry)
     print("ManifestStore created!")
 
